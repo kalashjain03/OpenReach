@@ -49,9 +49,19 @@ function Header() {
             Preview
           </a>
         </nav>
-        <a className="nav-cta" href="#enrich">
-          Get started <MoveUpRight size={14} />
-        </a>
+        <div className="nav-actions">
+          <a
+            className="nav-cta nav-tracker"
+            href="https://docs.google.com/spreadsheets/d/1jeXsd7U4dFpG1-hAhHVHiU2m-NjQXJC7UVoAW1ZX1uU/edit?gid=349773583#gid=349773583"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            View Tracker
+          </a>
+          <a className="nav-cta" href="#enrich">
+            Get started <MoveUpRight size={14} />
+          </a>
+        </div>
         <a className="help-link" href="mailto:hello@openreach.app" aria-label="Contact OpenReach">
           <CircleHelp size={16} strokeWidth={1.8} />
         </a>

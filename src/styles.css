@@ -167,8 +167,14 @@ main,
   color: var(--blue);
 }
 
-.topbar-inner > .nav-cta {
+.topbar-inner > .nav-actions {
   justify-self: end;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 9px;
 }
 
 .nav-cta {
@@ -1407,6 +1413,15 @@ main {
     font-size: 10px;
   }
 
+  .nav-actions {
+    gap: 6px;
+  }
+
+  .nav-actions .nav-tracker {
+    padding: 10px 8px;
+    font-size: 9px;
+  }
+
   .hero {
     padding-top: 68px;
   }
@@ -1543,6 +1558,15 @@ main {
   .footer-main,
   .footer-bottom {
     width: calc(100% - 30px);
+  }
+
+  .nav-actions {
+    gap: 4px;
+  }
+
+  .nav-actions .nav-tracker {
+    padding: 10px 6px;
+    font-size: 8px;
   }
 
   .hero {
